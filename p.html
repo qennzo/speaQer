@@ -1,0 +1,23 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>speaQer</title>
+<style>
+body{width:260px;margin:0;padding:18px 20px;background:#16181f;color:#f3f5ff;font:14px system-ui}
+header,label,div{display:flex;align-items:center;justify-content:space-between}div{padding:0 10px}
+header{font-weight:650;font-size:17px;letter-spacing:-.6px}
+output{color:#77e4c3;font:700 22px system-ui;font-variant-numeric:tabular-nums}
+input{cursor:pointer;appearance:none;margin:0}
+#v{display:block;width:244px;margin:24px 8px 11px;height:5px;border-radius:4px;background:linear-gradient(to right,#77e4c3 var(--x,0%),#414653 0)}
+#v::-webkit-slider-thumb{appearance:none;background:white;width:16px;height:16px;border-radius:50%}
+div{font-size:11px;color:#abb2c4}
+label{border-top:1px solid #303441;margin-top:18px;padding-top:14px;cursor:pointer}
+#b{width:36px;border-radius:15px;background:#414653;padding:3px}
+#b:before{content:"";display:block;width:14px;height:14px;border-radius:50%;background:white}
+#b:checked{background:#77e4c3}
+#b:checked:before{margin-left:auto;background:#16181f}
+small{display:block;color:#ffae94;margin-top:10px}
+small:empty{display:none}
+</style>
+<header>speaQer<output for="v">1×</output></header>
+<input type="range" id="v" min="1" max="5" step=".1" value="1" aria-label="Volumen" disabled>
+<div><span>1×</span><span>2×</span><span>3×</span><span>4×</span><span>5×</span></div>
+<label>Bass boost<input type="checkbox" id="b" disabled></label>
+<small role="alert"></small><script src="p.js"></script></html>

@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"speaQer","version":"1.1","minimum_chrome_version":"116","description":"Ultralight tab volume and bass booster by Qennzo.","icons":{"48":"s.png"},"permissions":["tabCapture","offscreen"],"action":{"default_popup":"p.html","default_icon":"s.png"},"background":{"service_worker":"s.js"}}
